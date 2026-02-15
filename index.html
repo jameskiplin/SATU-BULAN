@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Rasa Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-particles" aria-hidden="true"></div>
+  <div class="bg-wave" aria-hidden="true"></div>
+
+  <header class="site-header container">
+    <div class="brand">
+      <span class="brand-mark">WR</span>
+      <div>
+        <p class="brand-name">Warung Rasa Nusantara</p>
+        <p class="brand-sub">Masakan lokal favoritmu</p>
+      </div>
+    </div>
+    <a class="header-cta" href="#menuSection">Lihat Menu</a>
+  </header>
+
+  <section class="hero container" aria-label="Hero utama">
+    <div class="hero-copy">
+      <p class="eyebrow">Lezat, Cepat, Hemat</p>
+      <h1>Makan enak tanpa ribet, langsung dari warung favoritmu.</h1>
+      <p class="subtitle">Cari menu, atur jumlah, lalu kirim pesanan ke WhatsApp hanya dalam beberapa klik.</p>
+      <div class="hero-badges">
+        <span>Siap Antar</span>
+        <span>Bisa Custom</span>
+        <span>Harga Bersahabat</span>
+      </div>
+    </div>
+    <article class="hero-note">
+      <p class="note-label">Promo Hari Ini</p>
+      <h2>Diskon 15%</h2>
+      <p>Minimal pembelian Rp 75.000 khusus pemesanan online.</p>
+      <small>Jam operasional: 10.00 - 10.30 WIB</small>
+    </article>
+  </section>
+
+  <main class="container app-shell" id="menuSection">
+    <section class="menu-panel" aria-label="Daftar menu">
+      <div class="toolbar">
+        <input id="searchInput" type="text" placeholder="Cari menu favoritmu..." aria-label="Cari menu" />
+        <div class="filters" role="group" aria-label="Filter kategori">
+          <button class="filter-btn active" data-category="all">Semua</button>
+          <button class="filter-btn" data-category="makanan">Makanan</button>
+          <button class="filter-btn" data-category="minuman">Minuman</button>
+        </div>
+      </div>
+      <div id="menuContainer" class="menu-grid"></div>
+    </section>
+
+    <aside class="cart cart-panel" aria-label="Keranjang belanja">
+      <div class="cart-head">
+        <h2>Keranjang</h2>
+        <p id="cartMeta">0 item</p>
+      </div>
+      <ul id="cartItems"></ul>
+      <div id="cartTotal" class="total">Total: Rp 0</div>
+      <button class="checkout">Pesan Sekarang via WhatsApp</button>
+    </aside>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Warung Rasa Nusantara</p>
+    <p>Ubah menu kapan saja di file <code>script.js</code> dan style di <code>index.css</code>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

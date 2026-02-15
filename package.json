@@ -1,0 +1,13 @@
+{
+  "name": "warung-rasa-nusantara",
+  "version": "1.0.0",
+  "description": "Aplikasi warung makanan online",
+  "scripts": {
+    "dev": "live-server",
+    "start": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
+
